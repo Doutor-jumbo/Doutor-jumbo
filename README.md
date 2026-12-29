@@ -1,13 +1,5 @@
 # Pedro Leonardo
-
-\<p align="center">   \<img src="./assets/digital-genesis.gif" width="100%" alt="Digital Genesis — an expanding network of electric circuits" /> \</p>
-
-\<h3 align="center">   Exploring systems. Building ideas. Understanding technology. \</h3>
-
-\<p align="center">   \<code>SOFTWARE DEVELOPMENT\</code> ·   \<code>SYSTEMS ENGINEERING\</code> ·   \<code>INDEPENDENT RESEARCH\</code> \</p>
-
 ---
-
 ## 01 / About Me
 
 I'm a developer driven by curiosity and a passion for understanding how technology works beneath the surface.
